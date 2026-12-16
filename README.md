@@ -3,9 +3,9 @@
 An interactive, empathy-focused website: *See Beyond What You Know. Experience. Understand. Support.*
 Explore four conditions (Schizophrenia, OCD, PTSD, Bipolar Disorder) through short branching simulations.
 
-## Run it
-1. Unzip the folder.
-2. Double-click `index.html` (any modern browser). No install, server or internet needed.
+## Visit the website
+The website can be accessed by the following link:
+- `https://thrutheireyes.infinityfree.io/` -
 
 ## Files
 - `index.html` — landing page (hero, conditions, how it works, mission, resources) and simulation overlay
