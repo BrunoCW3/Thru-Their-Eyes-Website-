@@ -5,7 +5,7 @@ Explore four conditions (Schizophrenia, OCD, PTSD, Bipolar Disorder) through sho
 
 ## Visit the website
 The website can be accessed by the following link:
-- `https://thrutheireyes.infinityfree.io/` -
+https://thrutheireyes.infinityfree.io/
 
 ## Files
 - `index.html` — landing page (hero, conditions, how it works, mission, resources) and simulation overlay
