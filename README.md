@@ -1,25 +1,22 @@
 # Through Their Eyes
 
-An interactive, empathy-focused website: *See Beyond What You Know. Experience. Understand. Support.*
-Explore four conditions (Schizophrenia, OCD, PTSD, Bipolar Disorder) through short branching simulations.
+Interactive educational website (English only). Currently only **Schizophrenia** is playable; OCD, PTSD and Bipolar Disorder open a "Coming soon" popup.
 
-## Visit the website
-The website can be accessed by the following link:
-https://thrutheireyes.infinityfree.io/
+## Run / upload
+Unzip and open `index.html`, or upload all files to your host keeping them in the same folder. No build step or server needed.
 
 ## Files
-- `index.html` — landing page (hero, conditions, how it works, mission, resources) and simulation overlay
-- `style.css` — dark purple/gold theme, responsive layout, per-condition scene animations
-- `script.js` — all scenario content and logic
+- `index.html` — home page, condition cards, popup, simulation overlay
+- `style.css` — colour palette (variables at the top: midnight navy, deep purple, rich violet, soft lavender, warm gold). No animations or moving elements.
+- `content.js` — ALL editable text (questions, answers, feedback, results, insights)
+- `script.js` — logic (rarely needs edits)
 
-## How the simulations work
-Each condition has 2 steps: Step 1 (scene + question, options A/B/C) leads to one of three branches (1A/1B/1C), each with its own animated scene, a second question with 3 options, and a closing reflection with clinical background. The journey chips track which conditions you completed.
+## Flow
+5 questions × 3 answers → feedback panel (right on desktop, below on mobile) → Continue. Feedback for Q1–Q4 is identical text, but each question has its own editable element. Question 5 shows custom feedback (A, B or C) on the Results screen, with the **Explore More Insights** button → tabs: Definition & Symptoms, Causes, Treatment, Myths. A progress indicator is centred at the bottom.
+Scenes/videos are not included yet.
 
-## Editing content
-Scenarios live in the `S` array at the top of `script.js` (`m` = scene movement text, `q` = question, `o` = options, `b` = branches, `out` = outcome, `basis` = clinical note).
-
-## Sources
-NIMH, International OCD Foundation (IOCDF), Mayo Clinic.
+## Editing
+Open `content.js`: change `text`/`options`/`feedback` of any question separately. In question 5, `feedback.A/B/C` map to answers A/B/C. Insight tabs are in `insights`.
 
 ## Disclaimer
-Simulations are illustrative, meant to promote empathy and understanding. They do not replace clinical evaluation or a medical diagnosis.
+Educational only; not a diagnosis. Sources: NIMH, IOCDF, Mayo Clinic.
