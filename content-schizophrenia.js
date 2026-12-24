@@ -1,8 +1,12 @@
 /* ===== EDITABLE CONTENT: Schizophrenia =====
    Every question and every feedback is its own text element, even when repeated.
    Each string in a feedback list is one paragraph. Use double quotes around strings. */
-const CONTENT = {
+window.CONTENT = window.CONTENT || {};
+CONTENT.schizophrenia = {
 title: "Schizophrenia Experience",
+mode: "feedback",
+image: "images/schizophrenia-sim.jpg",
+imageAlt: "A young man sitting on a sofa in a dim, purple-lit room, surrounded by blurred versions of himself in distress",
 ui: {
   waiting: "Choose an answer to see feedback here.",
   next: "Continue Experience",
@@ -10,7 +14,7 @@ ui: {
   resultsSub: "You completed the Schizophrenia experience. Here is feedback on your final response:",
   more: "Explore More Insights",
   restart: "Restart Experience",
-  disclaimer: "This experience illustrates only selected possible experiences. It does not represent every person living with schizophrenia and is not a diagnosis."
+  disclaimer: "This experience is a fictional educational representation of selected experiences that may be associated with schizophrenia. It does not represent every person's experience, provide a clinical diagnosis, or replace professional medical advice. Schizophrenia affects individuals differently, and anyone concerned about their mental health should seek guidance from a qualified healthcare professional."
 },
 questions: [
  { text: "What might the character be experiencing right now?",
@@ -93,5 +97,23 @@ insights: [
    { h: "Myth 3: People with schizophrenia are automatically dangerous.", p: ["<strong>Fact:</strong> A diagnosis does not automatically make someone dangerous. People with schizophrenia are individuals and should not be defined by stereotypes."] },
    { h: "Myth 4: Schizophrenia cannot be treated.", p: ["<strong>Fact:</strong> It can be treated and managed. With appropriate treatment and support, many people can improve their quality of life, pursue education and work, and maintain relationships."] },
    { h: "Myth 5: People with schizophrenia cannot live meaningful lives.", p: ["<strong>Fact:</strong> A diagnosis does not define a person's future or abilities. People with schizophrenia can have goals, relationships, interests and careers."] }
+ ] },
+ { tab: "Assessment", blocks: [
+   { h: "Assessment", p: ["Diagnosis is made by a qualified mental health professional who considers symptoms, their duration and severity, medical and psychiatric history, daily functioning and other possible causes. No single blood test or brain scan confirms schizophrenia, and a single symptom or unusual belief is not enough for a diagnosis."] },
+   { h: "DSM-5 Criterion A: Characteristic Symptoms", p: ["At least two of the following present for a significant portion of time during a 1-month period. At least one must be delusions, hallucinations or disorganized speech."], ul: ["Delusions.", "Hallucinations.", "Disorganized speech.", "Grossly disorganized or catatonic behaviour.", "Negative symptoms (e.g., reduced emotional expression or lack of motivation)."] },
+   { h: "Criterion B: Social or Occupational Dysfunction", p: ["Significant impairment in work or education, relationships or self-care."] },
+   { h: "Criterion C: Duration", p: ["Continuous signs of the disturbance persist for at least 6 months, including at least 1 month of active-phase symptoms."] },
+   { h: "Criterion D: Exclusion of Mood Disorders", p: ["Schizoaffective disorder and depressive or bipolar disorder with psychotic features have been ruled out."] },
+   { h: "Criterion E: Substance and Medical Conditions", p: ["The disturbance is not caused by drugs, medications, alcohol, other substances or another medical condition."] },
+   { h: "Criterion F: Relationship to Autism Spectrum Disorder", p: ["If there is a history of autism spectrum disorder, additional prominent delusions or hallucinations must be present for at least 1 month."] }
+ ] },
+ { tab: "Support & Safety", blocks: [
+   { h: "Nursing Care of a Person with Schizophrenia", ul: ["Build a therapeutic relationship based on respect, patience and trust.", "Assess mental status, symptoms and changes in behaviour.", "Promote patient safety and assess risks when necessary.", "Use simple, clear and calm communication.", "Avoid arguing about delusions or confirming them as facts.", "Acknowledge the patient's feelings.", "Encourage medication adherence and explain possible side effects.", "Promote healthy habits: good sleep, proper nutrition, personal hygiene and daily activities.", "Involve family members with the patient's consent.", "Educate the patient about symptoms and relapse warning signs.", "Encourage regular follow-up appointments."] },
+   { h: "Supportive Communication", ul: ["Listen calmly and respectfully using short, clear sentences.", "Acknowledge feelings without confirming unverified beliefs.", "Avoid criticism, blame, ridicule or confrontation.", "Ask what kind of support they need.", "Encourage professional treatment and follow-up.", "Respect dignity, privacy, choices and independence."] },
+   { h: "Safety and When to Seek Help", ul: ["Seek professional assessment when experiencing hallucinations, delusions, disorganized thinking or significant changes in daily functioning.", "Seek urgent help if the person may harm themselves or others, cannot maintain immediate safety, or is in a severe crisis."], p: ["In immediate danger: do not leave the person alone if it is safe to stay, contact local emergency services, stay calm, avoid judgment and help them access mental health care."] }
+ ] },
+ { tab: "References", blocks: [
+   { h: "References and Further Reading", ul: ["<a href=\"https://www.who.int/news-room/fact-sheets/detail/schizophrenia\" target=\"_blank\" rel=\"noopener\">World Health Organization (WHO) – Schizophrenia</a>", "<a href=\"https://www.nimh.nih.gov/health/topics/schizophrenia\" target=\"_blank\" rel=\"noopener\">National Institute of Mental Health (NIMH) – Schizophrenia</a>", "<a href=\"https://www.nhs.uk/mental-health/conditions/schizophrenia/overview/\" target=\"_blank\" rel=\"noopener\">National Health Service (NHS) – Schizophrenia</a>"] }
  ] }
+
 ]};

@@ -11,7 +11,6 @@ section{padding:60px 6vw}.c{text-align:center}h2{text-align:center;font-size:cla
 h1{font-size:clamp(40px,6vw,72px);line-height:1.05;margin:8px 0 18px}h1 em{color:var(--warm)}
 .btn{display:inline-block;padding:12px 22px;border-radius:30px;background:var(--violet);color:#fff;text-decoration:none;border:1px solid var(--violet);margin:6px 6px 0 0;cursor:pointer;font:inherit;font-size:15px}
 .btn:hover{background:#7c52e0}.btn.ghost{background:none;border-color:var(--lav);color:var(--lav)}
-.orb{aspect-ratio:1;max-width:420px;width:100%;margin:auto;border-radius:50%;background:radial-gradient(circle at 40% 40%,#f6e3c4,var(--warm) 10%,var(--violet) 36%,var(--deep) 62%,transparent 72%)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
 .card{border:1px solid #4d3a94;border-radius:16px;padding:26px 20px;min-height:200px;cursor:pointer;text-align:left;color:var(--t);font:inherit;display:flex;flex-direction:column;justify-content:space-between}
 .card:hover{border-color:var(--warm)}.card h3{font-size:24px;margin:0 0 6px}.card small{color:var(--lav);font-size:14px}.card .go{color:var(--warm)}
@@ -38,4 +37,20 @@ blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--warm);col
 .blk{border-top:1px solid #2a1f55;padding-top:14px;margin-top:14px}.blk h3{font-size:19px;color:var(--lav);margin-bottom:8px}.blk ul{margin:6px 0;padding-left:20px;color:var(--m)}
 .prog{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px;border-top:1px solid #2a1f55;font-size:13px;color:var(--m)}
 .prog i{display:inline-block;width:34px;height:4px;margin:0 3px;border-radius:2px;background:#33295f}.prog i.on{background:var(--violet)}
-@media(max-width:760px){.hero,.mission,.main{grid-template-columns:1fr}.orb{max-width:240px}nav a{margin-left:12px}}
+@media(max-width:760px){.hero,.mission,.main{grid-template-columns:1fr}nav a{margin-left:12px}}
+.ok{color:#8fe3b0!important}.no{color:#f1a0a0!important}
+.blk a{color:var(--warm)}.blk h4{margin-bottom:4px}.blk p{margin:6px 0}
+.card2 .btn{margin-top:14px}
+
+.hero{position:relative;display:flex;align-items:center;min-height:80vh;padding:90px 6vw;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-24px;background:url(images/hero.jpg) 70% center/cover;filter:blur(4px)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--navy),transparent 30%),linear-gradient(90deg,#0a0e24f5 0%,#0a0e24d0 45%,#0a0e2470 100%)}
+.hero>div{position:relative;z-index:1;max-width:640px}
+.card{position:relative;overflow:hidden;min-height:260px;background-size:cover;background-position:center}
+.card::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0a0e2433 0%,#0a0e24f0 80%)}
+.card>*{position:relative}.card h3{text-shadow:0 1px 8px #000}.card small{color:var(--t)}
+.c-s{background-image:url(images/schizophrenia.jpg)}.c-o{background-image:url(images/ocd.jpg)}
+.c-p{background-image:url(images/ptsd.jpg)}.c-b{background-image:url(images/bipolar.jpg)}
+.ban{grid-column:1/-1;margin:0;border-radius:18px;overflow:hidden;border:1px solid #3d2f7a}
+.ban img{display:block;width:100%;height:220px;object-fit:cover;object-position:center 35%}
+@media(max-width:760px){.hero{min-height:70vh;padding:60px 6vw}.ban img{height:150px}}
