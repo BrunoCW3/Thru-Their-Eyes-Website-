@@ -322,3 +322,24 @@ blockquote {
   border-radius: 22px;
   box-shadow: 0 20px 55px rgba(40,60,45,0.18);
 }
+/* NEW IMAGE PATHS */
+
+.hero::before {
+  background-image: url("images/First page .JPEG");
+}
+
+.c-s {
+  background-image: url("images/Schizophrenia .JPEG");
+}
+
+.c-o {
+  background-image: url("images/OCD.JPEG");
+}
+
+.c-p {
+  background-image: url("images/PTSD .JPEG");
+}
+
+.c-b {
+  background-image: url("images/Bipolar .JPEG");
+}
