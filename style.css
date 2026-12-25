@@ -441,3 +441,6 @@ details.blk summary{cursor:pointer;font-weight:700}
 .hero .btn:not(.ghost){background:#3f7d2f;border-color:#3f7d2f;color:#fff}
 
 .hero .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tabs.bar{position:sticky;top:-24px;z-index:2;margin:12px 0 0;padding:10px 0;background:#f4f7f3}
+.tabs.bar .tab.on{color:#fff}
+.bar + .blk{border-top:0}
