@@ -392,3 +392,7 @@ footer{position:absolute;bottom:0;left:0;right:0;background:none;border:0;color:
 .leaves i:nth-child(5){left:78%;animation-delay:-9s}
 .leaves i:nth-child(6){left:93%;animation-delay:-14s;animation-duration:17s}
 @keyframes fall{25%{translate:40px 27vh}50%{translate:-25px 55vh}75%{translate:35px 82vh}100%{translate:0 110vh;rotate:540deg}}
+/* LEAVES: HOME + EXPLORE ONLY */
+.leaves{display:none}
+body:has(#home.on) .leaves,body:has(#explore.on) .leaves{display:block}
+@media(prefers-reduced-motion:reduce){.leaves{display:none!important}.card{animation:none!important}}
