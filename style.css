@@ -421,4 +421,4 @@ details.blk summary{cursor:pointer;font-weight:700}
 #sim .hub{justify-content:flex-start;padding-top:9vh}
 #sim .hub .frame{margin-bottom:13vh}
 #sim .hub .boxes{max-width:1000px}
-#sim .hub .boxes button{min-height:100px}
+#sim .hub .boxes button{min-height:300px}
