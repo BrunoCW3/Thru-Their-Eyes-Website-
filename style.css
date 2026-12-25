@@ -436,3 +436,6 @@ details.blk summary{cursor:pointer;font-weight:700}
 .hero h1 em{color:#b7e08a}
 .hero .eyebrow{color:#cdeaa8}
 .hero .btn:not(.ghost){background:rgba(88,135,70,.75)}
+.hero h1 em{color:#2e6b1f}
+.hero .eyebrow{color:#2e6b1f}
+.hero .btn:not(.ghost){background:#3f7d2f;border-color:#3f7d2f;color:#fff}
