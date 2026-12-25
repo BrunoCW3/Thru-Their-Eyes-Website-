@@ -419,6 +419,6 @@ details.blk summary{cursor:pointer;font-weight:700}
 #sim .hub .boxes svg{width:70px;height:70px;padding:15px}
 #sim:has(.hub) .prog{display:none}
 #sim .hub{justify-content:flex-start;padding-top:9vh}
-#sim .hub .frame{margin-bottom:5vh}
-#sim .hub .boxes{max-width:100px}
+#sim .hub .frame{margin-bottom:13vh}
+#sim .hub .boxes{max-width:1000px}
 #sim .hub .boxes button{min-height:100px}
