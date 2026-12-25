@@ -25,4 +25,26 @@
 <div id="pop" class="pop"><div class="box"><h3 id="pt"></h3><p>This experience is coming soon. For now, please start with Schizophrenia.</p><button class="btn" id="pc">Got it</button></div></div>
 <div id="sim"><div class="top"><b id="simtitle"></b><button id="x" aria-label="Close">✕</button></div>
 <div id="main" class="main"></div><div id="prog" class="prog"></div></div>
-<script src="content-schizophrenia.js"></script><script src="content-bipolar.js"></script><script src="content-ptsd.js"></script><script src="script.js"></script></body></html>
+<script src="content-schizophrenia.js"></script><script src="content-bipolar.js"></script><script src="content-ptsd.js"></script><script src="script.js"></script>
+<style>
+.main:has(.hub){max-width:none;padding:0;display:flex}
+.hub{flex:1;display:flex;flex-wrap:wrap;gap:16px;align-content:flex-end;justify-content:center;padding:6vh 5vw;background:url("images/POV.JPEG") center/cover}
+.hub button{flex:1 1 220px;max-width:320px;padding:28px 18px;border-radius:20px;border:1px solid #fff8;background:rgba(25,40,35,.6);color:#fff;font:700 19px system-ui;cursor:pointer}
+details.blk summary{cursor:pointer;font-weight:700}
+</style>
+<script>
+const PARTS=[["Disease Insight",/Definition|Cause|Treatment|Support/],["Evidence-Based Methodology",/Assessment|References/],["Interactive Analysis",/Myths/]];
+function insights(){
+ prog("Insights",0);
+ show(`<div class="hub">${PARTS.map((p,n)=>`<button onclick="openPart(${n})">${p[0]}</button>`).join("")}</div>`);
+}
+function openPart(n){
+ const [title,re]=PARTS[n];
+ const body=C.insights.filter(t=>re.test(t.tab)).flatMap(t=>t.blocks).map(b=>{
+  const text=P(b.p||[])+(b.ul?`<ul>${b.ul.map(x=>`<li>${x}</li>`).join("")}</ul>`:"");
+  return n==2?`<details class="blk"><summary>${b.h}</summary>${text}</details>`:`<section class="blk"><h3>${b.h}</h3>${text}</section>`;
+ }).join("");
+ show(`<div class="card2 wide"><h2>${title}</h2>${body}<p class="note">${C.ui.disclaimer}</p><button class="btn" onclick="insights()">← Back</button> <button class="btn ghost" onclick="close_()">Close</button></div>`);
+}
+</script>
+</body></html>
