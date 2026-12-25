@@ -38,13 +38,21 @@ function insights(){
  prog("Insights",0);
  show(`<div class="hub">${PARTS.map((p,n)=>`<button onclick="openPart(${n})">${p[0]}</button>`).join("")}</div>`);
 }
-function openPart(n){
+function openPart(n,k=0){
  const [title,re]=PARTS[n];
- const body=C.insights.filter(t=>re.test(t.tab)).flatMap(t=>t.blocks).map(b=>{
+   const cats=C.insights.filter(t=>re.test(t.tab)).flatMap(t=>{
+  if(t.tab!="Definition & Symptoms")return [t];
+  const def=/^(What Is|Types)/;
+  return [{tab:"Definition",blocks:t.blocks.filter(b=>def.test(b.h))},{tab:"Symptoms",blocks:t.blocks.filter(b=>!def.test(b.h))}];
+ });
+ const order=["Definition","Symptoms","Causes","Treatment","Support & Safety","Assessment","References","Myths"];
+ cats.sort((x,y)=>order.indexOf(x.tab)-order.indexOf(y.tab));
+  const body=cats[k].blocks.map(b=>{
   const text=P(b.p||[])+(b.ul?`<ul>${b.ul.map(x=>`<li>${x}</li>`).join("")}</ul>`:"");
   return n==2?`<details class="blk"><summary>${b.h}</summary>${text}</details>`:`<section class="blk"><h3>${b.h}</h3>${text}</section>`;
  }).join("");
- show(`<div class="card2 wide"><h2>${title}</h2>${body}<p class="note">${C.ui.disclaimer}</p><button class="btn" onclick="insights()">← Back</button> <button class="btn ghost" onclick="close_()">Close</button></div>`);
+  const bar=cats.length>1?`<div class="tabs bar">${cats.map((c,x)=>`<button class="tab ${x==k?"on":""}" onclick="openPart(${n},${x})">${c.tab}</button>`).join("")}</div>`:"";
+ show(`<div class="card2 wide"><h2>${title}</h2>${bar}${body}<p class="note">${C.ui.disclaimer}</p><button class="btn" onclick="insights()">← Back</button> <button class="btn ghost" onclick="close_()">Close</button></div>`);
 }
 </script>
   <style>
