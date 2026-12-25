@@ -416,5 +416,5 @@ details.blk summary{cursor:pointer;font-weight:700}
 #sim:has(.hub) .top,#sim:has(.hub) .prog{background:transparent;border:0;box-shadow:none}
 #sim .hub .boxes{max-width:720px;gap:20px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
 #sim .hub .boxes button{min-height:180px;gap:14px;font-size:18px;background:rgba(35,45,48,.35);border:1px solid #fff5;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-#sim .hub .boxes svg{width:64px;height:64px;padding:12px}
+#sim .hub .boxes svg{width:70px;height:70px;padding:15px}
 #sim:has(.hub) .prog{display:none}
