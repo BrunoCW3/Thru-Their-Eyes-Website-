@@ -411,3 +411,6 @@ body:has(#home.on) .leaves,body:has(#explore.on) .leaves{display:block}
 .hub .boxes button{min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;border-radius:20px;border:1px solid #fff7;background:rgba(255,255,255,.06);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);color:#fff;font:600 21px Outfit,sans-serif;text-shadow:0 2px 8px #000a;cursor:pointer}
 .hub svg{width:72px;height:72px;padding:14px;border-radius:16px;background:#fff3;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 details.blk summary{cursor:pointer;font-weight:700}
+#sim .hub .boxes button{background:rgba(255,255,255,.03);backdrop-filter:none;-webkit-backdrop-filter:none;font-family:Lora,serif;text-shadow:0 2px 8px #000c}
+#sim .hub .boxes svg{width:100px;height:100px}
+#sim:has(.hub) .top,#sim:has(.hub) .prog{background:transparent;border:0;box-shadow:none}
