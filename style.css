@@ -432,3 +432,7 @@ details.blk summary{cursor:pointer;font-weight:700}
 }
 #sim .hub .boxes{display:flex;flex-wrap:nowrap;justify-content:center;gap:20px;width:100%;max-width:840px;padding:20px;box-sizing:border-box;border-radius:26px}
 #sim .hub .boxes button{flex:1;min-width:0;max-width:250px;min-height:210px}
+/* HOME: GREEN ACCENT */
+.hero h1 em{color:#b7e08a}
+.hero .eyebrow{color:#cdeaa8}
+.hero .btn:not(.ghost){background:rgba(88,135,70,.75)}
