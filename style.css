@@ -422,3 +422,5 @@ details.blk summary{cursor:pointer;font-weight:700}
 #sim .hub .frame{margin-bottom:13vh}
 #sim .hub .boxes{max-width:1000px}
 #sim .hub .boxes button{min-height:300px}
+#sim:has(.hub) .top{padding-top:8px;padding-bottom:8px;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+#sim:has(.hub) #simtitle{font-size:14px}
