@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@600&display=swap");
 :root{--navy:#0a0e24;--deep:#2a1458;--violet:#6d3fd1;--lav:#c9b8f0;--warm:#e9b873;--t:#efeaff;--m:#a99fcf}
 *{box-sizing:border-box}
 body{margin:0;background:linear-gradient(180deg,var(--navy),#17103a 60%,var(--navy));color:var(--t);font:16px/1.6 system-ui,sans-serif}
@@ -396,3 +397,17 @@ footer{position:absolute;bottom:0;left:0;right:0;background:none;border:0;color:
 .leaves{display:none}
 body:has(#home.on) .leaves,body:has(#explore.on) .leaves{display:block}
 @media(prefers-reduced-motion:reduce){.leaves{display:none!important}.card{animation:none!important}}
+#sim .hub .boxes button{font-family:Lora,serif}
+/* ===== HUB PAGE ===== */
+.main:has(.hub){max-width:none;padding:0;display:flex}
+#sim:has(.hub){background:url("images/Additional 2 .JPEG") center/cover}
+#sim:has(.hub) .top,#sim:has(.hub) .prog{background:rgba(20,35,30,.25);border:0;box-shadow:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#sim:has(.hub) .top *,#sim:has(.hub) .prog *{color:#fff}
+.hub{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 5vw;color:#fff;text-align:center;font-family:Outfit,sans-serif}
+.hub .frame{border:1px solid #fff9;border-radius:18px;padding:16px 32px;margin-bottom:28px;background:#ffffff0d}
+.hub .frame h2{margin:0;color:#fff;font:700 clamp(28px,4vw,46px) "Cormorant Garamond",serif;text-transform:uppercase}
+.hub .frame p{margin:4px 0 0;color:#fff;font-size:19px}
+.hub .boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;width:100%;max-width:960px}
+.hub .boxes button{min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;border-radius:20px;border:1px solid #fff7;background:rgba(255,255,255,.06);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);color:#fff;font:600 21px Outfit,sans-serif;text-shadow:0 2px 8px #000a;cursor:pointer}
+.hub svg{width:72px;height:72px;padding:14px;border-radius:16px;background:#fff3;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+details.blk summary{cursor:pointer;font-weight:700}
