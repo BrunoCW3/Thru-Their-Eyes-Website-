@@ -60,3 +60,12 @@ function showPage(){
 }
 window.addEventListener("hashchange",showPage);
 showPage();
+
+/* SHOW CORRECT ANSWER + WHY */
+function check(){
+  const q=C.questions[i],ok=ans[i]===q.correct;
+  lock(ans[i]);$("#chk").disabled=true;$("#skip").disabled=true;
+  document.querySelectorAll(".opt")[q.correct].style.cssText="border:2px solid #8fe3b0";
+  $("#fb").innerHTML=`<h4 class="${ok?"ok":"no"}">${ok?"Correct!":"Incorrect"}</h4>${ok?"":`<p><strong>Correct answer:</strong> ${q.options[q.correct]}</p>`}${P(q.feedback)}<button class="btn" id="next">Next</button>`;
+  $("#next").onclick=next;
+}

@@ -8,3 +8,15 @@ window.insights=function(){
   page.setAttribute("class","page");
   book.append(page);
 };
+
+/* BACK TO CONDITIONS */
+const hubNoBack=window.insights;
+window.insights=function(){
+  hubNoBack();
+  const b=document.createElement("button");
+  b.className="btn ghost";
+  b.textContent="← Back to conditions";
+  b.style.cssText="margin-top:28px;flex:none;padding:10px 24px;font-size:15px;border-radius:30px;color:#fff;background:rgba(255,255,255,.14);border-color:#fff7";
+  b.onclick=()=>{close_();location.hash="explore"};
+  document.querySelector(".hub").append(b);
+};
