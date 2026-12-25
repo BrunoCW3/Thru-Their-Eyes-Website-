@@ -49,3 +49,14 @@ document.querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>start(b.datas
 $("#x").onclick=close_;
 document.querySelectorAll(".soon").forEach(b=>b.onclick=()=>{$("#pt").textContent=b.dataset.name;$("#pop").classList.add("on")});
 $("#pc").onclick=()=>$("#pop").classList.remove("on");
+/* PAGES */
+function showPage(){
+  const ids=["home","explore","about","resources"];
+  const h=location.hash.slice(1);
+  const p=ids.includes(h)?h:"home";
+  document.querySelectorAll("[data-p]").forEach(s=>s.classList.toggle("on",s.dataset.p===p));
+  close_();
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",showPage);
+showPage();
