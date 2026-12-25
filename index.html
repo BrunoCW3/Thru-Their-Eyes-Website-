@@ -52,7 +52,8 @@ function openPart(n,k=0){
   return n==2?`<details class="blk"><summary>${b.h}</summary>${text}</details>`:`<section class="blk"><h3>${b.h}</h3>${text}</section>`;
  }).join("");
   const bar=cats.length>1?`<div class="tabs bar">${cats.map((c,x)=>`<button class="tab ${x==k?"on":""}" onclick="openPart(${n},${x})">${c.tab}</button>`).join("")}</div>`:"";
- show(`<div class="card2 wide"><h2>${title}</h2>${bar}${body}<p class="note">${C.ui.disclaimer}</p><button class="btn" onclick="insights()">← Back</button> <button class="btn ghost" onclick="close_()">Close</button></div>`);
+  const nx=k<cats.length-1?`openPart(${n},${k+1})`:n<2?`openPart(${n+1})`:`insights()`;
+  show(`<div class="card2 wide"><h2>${title}</h2>${bar}${body}<p class="note">${C.ui.disclaimer}</p><button class="btn" onclick="insights()">← Back</button> <button class="btn" onclick="${nx}">Next →</button></div>`);
 }
 </script>
   <style>
