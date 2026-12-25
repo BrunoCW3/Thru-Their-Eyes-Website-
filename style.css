@@ -458,3 +458,4 @@ details.blk summary{cursor:pointer;font-weight:700}
 #sim .tabs.bar .tab.on{border-bottom-color:#fff;font-weight:700}
 #sim .tabs.bar .tab::after{content:"";display:block;width:9px;height:9px;margin:7px auto -14px;border-radius:50%;background:#aaa}
 #sim .tabs.bar .tab.on::after{background:#fff}
+#sim:has([onclick="insights()"])::before{background-image:linear-gradient(#0004,#0004),url("images/POV.JPEG");filter:blur(3px)}
