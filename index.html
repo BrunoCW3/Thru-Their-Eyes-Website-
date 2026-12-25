@@ -47,4 +47,23 @@ function openPart(n){
  show(`<div class="card2 wide"><h2>${title}</h2>${body}<p class="note">${C.ui.disclaimer}</p><button class="btn" onclick="insights()">← Back</button> <button class="btn ghost" onclick="close_()">Close</button></div>`);
 }
 </script>
+  <style>
+.hub{flex-direction:column;flex-wrap:nowrap;align-items:center;justify-content:center;gap:12px;padding:32px 5vw;background:linear-gradient(#0004,#0004),url("images/Additional 2 .JPEG") center/cover;color:#fff;text-align:center;font-family:system-ui,sans-serif}
+.hub h2{margin:0;color:#fff;font-size:clamp(24px,4vw,42px);text-transform:uppercase}
+.hub p{margin:0 0 28px;color:#fff;font-size:19px}
+.hub .boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;width:100%;max-width:960px}
+.hub .boxes button{max-width:none;min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;background:rgba(255,255,255,.16);border:1px solid #fff7;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:21px;color:#fff}
+.hub svg{width:44px;height:44px;padding:14px;border-radius:16px;background:#fff3;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<script>
+function insights(){
+ prog("Insights",0);
+ const box=(n,name,d)=>`<button onclick="openPart(${n})"><svg viewBox="0 0 24 24"><path d="${d}"/></svg>${name}</button>`;
+ show(`<div class="hub"><h2>03 / Clinical Foundation &amp; Insights</h2><p>Bridging Empathy and Science</p><div class="boxes">
+ ${box(1,"Evidence-Based Methodology","M12 3a6 6 0 1 0 0 12a6 6 0 0 0 0-12M8.5 14L7 21l5-3 5 3-1.5-7")}
+ ${box(0,"Disease Insight","M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1v14")}
+ ${box(2,"Interactive Analysis","M3 4h13v9H8l-5 4zM19 9h2v11l-4-3h-7v-2")}
+ </div></div>`);
+}
+</script>
 </body></html>
