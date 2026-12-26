@@ -53,4 +53,21 @@ function moment(k,next,label){
 /* schizophrenia + bipolar: after the questions */
 const realResults=window.results;
 window.results=function(){
-  if(!X[key]||ans
+  if(!X[key]||ans.seen)return realResults();
+  ans.seen=true;
+  moment(key,realResults,"See my results");
+};
+/* PTSD: before the educational content */
+const realStart=window.start;
+window.start=function(k){
+  realStart(k);
+  if(k==="ptsd")moment(k,insights,"Learn about PTSD");
+};
+/* OCD: opens from its card */
+const ocd=document.querySelector("#explore .soon");
+if(ocd)ocd.onclick=()=>{
+  $("#simtitle").textContent="Obsessive-Compulsive Disorder (OCD)";
+  sim.classList.add("on");document.body.style.overflow="hidden";
+  moment("ocd",()=>{close_();location.hash="explore"},"Back to conditions");
+};
+})();
